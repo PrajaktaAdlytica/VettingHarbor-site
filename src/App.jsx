@@ -333,7 +333,7 @@ function Footer() {
               {t}
             </Link>
           ))}
-          <a href="/about#team">Team</a>
+          <a href="/team">Team</a>
           <address className="company-address">
             224/22 Pham Van Hai Street<br />
             Ward 5, Tan Binh District<br />
@@ -2366,7 +2366,8 @@ function Site() {
         }
       >
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/" element={<><Home /><Team showPageLink /></>} />
+          <Route path="/team" element={<Team standalone />} />
           {Object.entries(pages).map(([path, data]) => (
             <Route
               key={path}
