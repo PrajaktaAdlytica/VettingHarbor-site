@@ -1,3 +1,4 @@
+import { Team } from "./Team";
 import { useState, useEffect, useRef } from "react";
 import {
   BrowserRouter,
@@ -332,6 +333,7 @@ function Footer() {
               {t}
             </Link>
           ))}
+          <a href="/about#team">Team</a>
           <address className="company-address">
             224/22 Pham Van Hai Street<br />
             Ward 5, Tan Binh District<br />
@@ -1602,6 +1604,7 @@ function StandardPage({ data }) {
           ))}
         </div>
       </section>
+      {location.pathname.replace(/\/$/, "") === "/about" && <Team />}
       {data.eyebrow === "Assurance boundaries" && (
         <section className="container section-space">
           <Lifecycle />
